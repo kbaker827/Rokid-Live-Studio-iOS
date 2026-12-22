@@ -1,5 +1,7 @@
 # Rokid Live Studio — iOS
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 > Stream your Rokid AR glasses camera and microphone to YouTube and Twitch directly from your iPhone.
 
 ---
